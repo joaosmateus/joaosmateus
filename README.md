@@ -25,4 +25,4 @@ Industrial engineer (MSc) turned data and automation builder. I document how wor
 
 ### Public code
 
-[**career-website**](https://github.com/PutoMateus/career-website): my personal site, one HTML file, no frameworks, three languages. Most of my other work is for clients and stays private.
+[**career-website**](https://github.com/joaosmateus/career-website): my personal site, one HTML file, no frameworks, three languages. Most of my other work is for clients and stays private.
